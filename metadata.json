@@ -1,0 +1,6 @@
+{
+  "name": "SEE Science",
+  "description": "Offline bilingual (Nepali & English) Grade 10 SEE Science & Technology MCQ learning app covering all 19 Nepal CDC chapters with Bloom's Taxonomy, Mock Tests, and Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
